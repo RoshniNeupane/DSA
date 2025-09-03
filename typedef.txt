@@ -1,0 +1,10 @@
+typedef
+-used to give alias name of datatype.
+typedef(existing-datatype)<NewName>
+typedef int xyz;
+#include<stdio.h>
+typedef int Integer;
+int main(){
+Integer i=10;
+printf("%d",i);
+}
